@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+vagas_ja_avisadas.json
+.env
